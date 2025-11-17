@@ -1,0 +1,13 @@
+pandas
+scikit-learn
+matplotlib
+seaborn
+torch
+transformers
+datasets
+flask
+python-dotenv
+gdown
+streamlit
+gtts
+playsound==1.2.2
